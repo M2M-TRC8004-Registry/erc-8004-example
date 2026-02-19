@@ -207,8 +207,22 @@ The example works with any EVM-compatible network:
 - **Local Development**: Anvil/Hardhat (default)
 - **Testnets**: Sepolia, Goerli, Base Sepolia
 - **Mainnets**: Ethereum, Base, Arbitrum, Optimism
+- **TRON**: Mainnet and Shasta testnet (via [M2M TRC-8004](https://m2mregistry.io))
 
 Simply update the `RPC_URL` and `CHAIN_ID` in your `.env` file.
+
+#### TRON Deployment
+
+For deploying on TRON, use [TronBox](https://developers.tron.network/docs/tronbox) instead of Foundry. The M2M project provides a complete TRON implementation:
+
+| Contract | TRON Mainnet | Shasta Testnet |
+|----------|-------------|----------------|
+| IdentityRegistry | `THmfi8uJuUpTfUmYLDX7UD1KaE4P6HKgqA` | `TFKNqk9bjwWp5uRiiGimqfLhVQB8jSxYi7` |
+| ReputationRegistry | `TV8KWmp8qcj55sjs1NSjVxmRmZP7CYzNxH` | `TRaYogyr2qc7WgsmuVF5Js39aCmoG7vZrA` |
+| ValidationRegistry | `TCoJA4BYXWZhp5eanCchMw67VA83tQ83n1` | `TPgGWWyUdxNryUCN49TdT4b3F4WB3Edr16` |
+
+- **Python SDK**: `pip install trc8004-m2m` ([GitHub](https://github.com/M2M-TRC8004-Registry/trc8004-m2m-sdk))
+- **Registry Explorer**: [m2mregistry.io](https://m2mregistry.io)
 
 ## 🎓 Learning Outcomes
 
@@ -276,6 +290,7 @@ This example is designed to be educational and extensible. Contributions are wel
 - **CrewAI Documentation**: https://docs.crewai.com/
 - **A2A Protocol**: https://a2a-protocol.org/
 - **Foundry Book**: https://book.getfoundry.sh/
+- **M2M TRC-8004 Registry**: https://m2mregistry.io — ERC-8004 on TRON
 
 ## ⚠️ Important Notes
 
